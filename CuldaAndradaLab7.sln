@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CuldaAndradaLab7", "CuldaAndradaLab7.csproj", "{742EA043-6C5A-4867-A774-6C80158F14DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{742EA043-6C5A-4867-A774-6C80158F14DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{742EA043-6C5A-4867-A774-6C80158F14DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{742EA043-6C5A-4867-A774-6C80158F14DB}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{742EA043-6C5A-4867-A774-6C80158F14DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{742EA043-6C5A-4867-A774-6C80158F14DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {839F862C-E78D-4579-A6BF-F1AC920DD942}
+	EndGlobalSection
+EndGlobal
